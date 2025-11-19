@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2023-06-14",
+    "speaker": "Jerome Powell",
+    "text": "Our decisions are based on the incoming data and the outlook. We remain strongly committed to returning inflation to our 2 percent objective. Markets should expect data-dependent decisions. Equity prices opened stronger after the Q&A, and we noted resilience in consumer spending.",
+    "publication": "Reuters",
+    "market_reaction": "up",
+    "sp500_change": 0.45
+  },
+  {
+    "date": "2022-12-14",
+    "speaker": "Jerome Powell",
+    "text": "We will continue to make decisions meeting by meeting. Policy is sufficiently restrictive when it brings inflation down. Some rumors about an early pivot are unfounded; balance sheet runoff continues. Tech stocks lagged and volatility remained.",
+    "publication": "Bloomberg",
+    "market_reaction": "down",
+    "sp500_change": -0.62
+  },
+  {
+    "date": "2021-03-17",
+    "speaker": "Jerome Powell",
+    "text": "We expect inflation to move up this year but remain well anchored. The committee seeks to achieve maximum employment. Questions on liquidity facilities will be addressed. Traders watched the dollar and gold as the press tone turned cautiously optimistic.",
+    "publication": "Wall Street Journal",
+    "market_reaction": "neutral",
+    "sp500_change": 0.05
+  }
+]
