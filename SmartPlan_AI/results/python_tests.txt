@@ -1,0 +1,19 @@
+test_completed_target_needs_no_action (test_algorithms.AStarTests.test_completed_target_needs_no_action) ... ok
+test_path_respects_all_prerequisites (test_algorithms.AStarTests.test_path_respects_all_prerequisites) ... ok
+test_high_risk_profile_scores_above_stable_profile (test_algorithms.BayesTests.test_high_risk_profile_scores_above_stable_profile) ... ok
+test_schedule_has_no_collision_and_spreads_courses (test_algorithms.CSPTests.test_schedule_has_no_collision_and_spreads_courses) ... ok
+test_training_is_reproducible_and_exports_browser_model (test_algorithms.MLTests.test_training_is_reproducible_and_exports_browser_model) ... ok
+test_astar_matches_breadth_first_search (test_boundaries.BoundaryTests.test_astar_matches_breadth_first_search) ... ok
+test_bayes_matches_cpt_enumeration (test_boundaries.BoundaryTests.test_bayes_matches_cpt_enumeration) ... ok
+test_bayes_threshold_boundary (test_boundaries.BoundaryTests.test_bayes_threshold_boundary) ... ok
+test_daily_capacity_is_checked (test_boundaries.BoundaryTests.test_daily_capacity_is_checked) ... ok
+test_empty_schedule (test_boundaries.BoundaryTests.test_empty_schedule) ... ok
+test_prerequisite_cycle_is_rejected (test_boundaries.BoundaryTests.test_prerequisite_cycle_is_rejected) ... ok
+test_recognized_course_stops_prerequisite_expansion (test_boundaries.BoundaryTests.test_recognized_course_stops_prerequisite_expansion) ... ok
+test_same_course_needs_distinct_days (test_boundaries.BoundaryTests.test_same_course_needs_distinct_days) ... ok
+test_unknown_target_is_rejected (test_boundaries.BoundaryTests.test_unknown_target_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.384s
+
+OK

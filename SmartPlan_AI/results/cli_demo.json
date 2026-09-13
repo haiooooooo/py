@@ -1,0 +1,11 @@
+{
+  "risk_probability": 0.9102,
+  "risk_level": "Cao",
+  "learning_path": [
+    "DSA201",
+    "AI201",
+    "ML301",
+    "CV401"
+  ],
+  "next_action": "Chia bài tập thành mốc nhỏ và chốt hai phiên xử lý bài tồn."
+}

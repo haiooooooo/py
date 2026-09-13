@@ -1,0 +1,1131 @@
+{
+  "paths": [
+    {
+      "completed": [],
+      "target": "AI201",
+      "path": [
+        "PRG101",
+        "MAT101",
+        "DSA201",
+        "AI201"
+      ],
+      "expanded": 6,
+      "cost": 4
+    },
+    {
+      "completed": [],
+      "target": "CV401",
+      "path": [
+        "PRG101",
+        "MAT101",
+        "STA101",
+        "DSA201",
+        "AI201",
+        "ML301",
+        "CV401"
+      ],
+      "expanded": 15,
+      "cost": 7
+    },
+    {
+      "completed": [],
+      "target": "CAP401",
+      "path": [
+        "PRG101",
+        "DBS201",
+        "MAT101",
+        "STA101",
+        "SWE201",
+        "PM301",
+        "WEB201",
+        "DSA201",
+        "AI201",
+        "ETH301",
+        "ML301",
+        "CAP401"
+      ],
+      "expanded": 130,
+      "cost": 12
+    },
+    {
+      "completed": [
+        "PRG101",
+        "MAT101",
+        "STA101"
+      ],
+      "target": "AI201",
+      "path": [
+        "DSA201",
+        "AI201"
+      ],
+      "expanded": 2,
+      "cost": 2
+    },
+    {
+      "completed": [
+        "PRG101",
+        "MAT101",
+        "STA101"
+      ],
+      "target": "CV401",
+      "path": [
+        "DSA201",
+        "AI201",
+        "ML301",
+        "CV401"
+      ],
+      "expanded": 4,
+      "cost": 4
+    },
+    {
+      "completed": [
+        "PRG101",
+        "MAT101",
+        "STA101"
+      ],
+      "target": "CAP401",
+      "path": [
+        "DBS201",
+        "SWE201",
+        "PM301",
+        "WEB201",
+        "DSA201",
+        "AI201",
+        "ETH301",
+        "ML301",
+        "CAP401"
+      ],
+      "expanded": 54,
+      "cost": 9
+    },
+    {
+      "completed": [
+        "ML301"
+      ],
+      "target": "AI201",
+      "path": [
+        "PRG101",
+        "MAT101",
+        "DSA201",
+        "AI201"
+      ],
+      "expanded": 6,
+      "cost": 4
+    },
+    {
+      "completed": [
+        "ML301"
+      ],
+      "target": "CV401",
+      "path": [
+        "CV401"
+      ],
+      "expanded": 1,
+      "cost": 1
+    },
+    {
+      "completed": [
+        "ML301"
+      ],
+      "target": "CAP401",
+      "path": [
+        "PRG101",
+        "DBS201",
+        "MAT101",
+        "SWE201",
+        "PM301",
+        "WEB201",
+        "DSA201",
+        "AI201",
+        "ETH301",
+        "CAP401"
+      ],
+      "expanded": 56,
+      "cost": 10
+    },
+    {
+      "completed": [
+        "AI201",
+        "STA101"
+      ],
+      "target": "AI201",
+      "path": [],
+      "expanded": 0,
+      "cost": 0
+    },
+    {
+      "completed": [
+        "AI201",
+        "STA101"
+      ],
+      "target": "CV401",
+      "path": [
+        "ML301",
+        "CV401"
+      ],
+      "expanded": 2,
+      "cost": 2
+    },
+    {
+      "completed": [
+        "AI201",
+        "STA101"
+      ],
+      "target": "CAP401",
+      "path": [
+        "ETH301",
+        "PRG101",
+        "DBS201",
+        "SWE201",
+        "PM301",
+        "WEB201",
+        "ML301",
+        "CAP401"
+      ],
+      "expanded": 40,
+      "cost": 8
+    },
+    {
+      "completed": [
+        "CV401"
+      ],
+      "target": "AI201",
+      "path": [
+        "PRG101",
+        "MAT101",
+        "DSA201",
+        "AI201"
+      ],
+      "expanded": 6,
+      "cost": 4
+    },
+    {
+      "completed": [
+        "CV401"
+      ],
+      "target": "CV401",
+      "path": [],
+      "expanded": 0,
+      "cost": 0
+    },
+    {
+      "completed": [
+        "CV401"
+      ],
+      "target": "CAP401",
+      "path": [
+        "PRG101",
+        "DBS201",
+        "MAT101",
+        "STA101",
+        "SWE201",
+        "PM301",
+        "WEB201",
+        "DSA201",
+        "AI201",
+        "ETH301",
+        "ML301",
+        "CAP401"
+      ],
+      "expanded": 130,
+      "cost": 12
+    }
+  ],
+  "profiles": [
+    {
+      "input": {
+        "attendance_rate": 0.92,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 0,
+        "sleep_hours": 7.2,
+        "credits": 17,
+        "commute_minutes": 45
+      },
+      "probability": 0.068,
+      "contributions": {
+        "workload_high": 0.0,
+        "sleep_low": 0.0,
+        "attendance_low": 0.0,
+        "missed_high": 0.0
+      },
+      "pass": 0.8018827081991713
+    },
+    {
+      "input": {
+        "attendance_rate": 0.92,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 2,
+        "sleep_hours": 7.2,
+        "credits": 17,
+        "commute_minutes": 45
+      },
+      "probability": 0.54,
+      "contributions": {
+        "workload_high": 0.0,
+        "sleep_low": 0.0,
+        "attendance_low": 0.0,
+        "missed_high": 0.47200000000000003
+      },
+      "pass": 0.46780672168245463
+    },
+    {
+      "input": {
+        "attendance_rate": 0.78,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 0,
+        "sleep_hours": 7.2,
+        "credits": 17,
+        "commute_minutes": 45
+      },
+      "probability": 0.47500000000000003,
+      "contributions": {
+        "workload_high": 0.0,
+        "sleep_low": 0.0,
+        "attendance_low": 0.40700000000000003,
+        "missed_high": 0.0
+      },
+      "pass": 0.5912201482081092
+    },
+    {
+      "input": {
+        "attendance_rate": 0.78,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 2,
+        "sleep_hours": 7.2,
+        "credits": 17,
+        "commute_minutes": 45
+      },
+      "probability": 0.831,
+      "contributions": {
+        "workload_high": 0.0,
+        "sleep_low": 0.0,
+        "attendance_low": 0.2909999999999999,
+        "missed_high": 0.3559999999999999
+      },
+      "pass": 0.23902307904547873
+    },
+    {
+      "input": {
+        "attendance_rate": 0.92,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 0,
+        "sleep_hours": 6,
+        "credits": 17,
+        "commute_minutes": 45
+      },
+      "probability": 0.1576,
+      "contributions": {
+        "workload_high": 0.0,
+        "sleep_low": 0.08959999999999999,
+        "attendance_low": 0.0,
+        "missed_high": 0.0
+      },
+      "pass": 0.6835568582896441
+    },
+    {
+      "input": {
+        "attendance_rate": 0.92,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 2,
+        "sleep_hours": 6,
+        "credits": 17,
+        "commute_minutes": 45
+      },
+      "probability": 0.6040000000000001,
+      "contributions": {
+        "workload_high": 0.0,
+        "sleep_low": 0.06400000000000006,
+        "attendance_low": 0.0,
+        "missed_high": 0.44640000000000013
+      },
+      "pass": 0.3193222190597343
+    },
+    {
+      "input": {
+        "attendance_rate": 0.78,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 0,
+        "sleep_hours": 6,
+        "credits": 17,
+        "commute_minutes": 45
+      },
+      "probability": 0.555,
+      "contributions": {
+        "workload_high": 0.0,
+        "sleep_low": 0.08000000000000002,
+        "attendance_low": 0.3974000000000001,
+        "missed_high": 0.0
+      },
+      "pass": 0.4356279482588461
+    },
+    {
+      "input": {
+        "attendance_rate": 0.78,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 2,
+        "sleep_hours": 6,
+        "credits": 17,
+        "commute_minutes": 45
+      },
+      "probability": 0.8662000000000001,
+      "contributions": {
+        "workload_high": 0.0,
+        "sleep_low": 0.03520000000000012,
+        "attendance_low": 0.2622,
+        "missed_high": 0.31120000000000003
+      },
+      "pass": 0.14356632346459552
+    },
+    {
+      "input": {
+        "attendance_rate": 0.92,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 0,
+        "sleep_hours": 7.2,
+        "credits": 21,
+        "commute_minutes": 45
+      },
+      "probability": 0.1744,
+      "contributions": {
+        "workload_high": 0.1064,
+        "sleep_low": 0.0,
+        "attendance_low": 0.0,
+        "missed_high": 0.0
+      },
+      "pass": 0.7614921383375742
+    },
+    {
+      "input": {
+        "attendance_rate": 0.92,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 2,
+        "sleep_hours": 7.2,
+        "credits": 21,
+        "commute_minutes": 45
+      },
+      "probability": 0.616,
+      "contributions": {
+        "workload_high": 0.07599999999999996,
+        "sleep_low": 0.0,
+        "attendance_low": 0.0,
+        "missed_high": 0.4416
+      },
+      "pass": 0.40946510546149256
+    },
+    {
+      "input": {
+        "attendance_rate": 0.78,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 0,
+        "sleep_hours": 7.2,
+        "credits": 21,
+        "commute_minutes": 45
+      },
+      "probability": 0.57,
+      "contributions": {
+        "workload_high": 0.09499999999999992,
+        "sleep_low": 0.0,
+        "attendance_low": 0.39559999999999995,
+        "missed_high": 0.0
+      },
+      "pass": 0.5328989400406751
+    },
+    {
+      "input": {
+        "attendance_rate": 0.78,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 2,
+        "sleep_hours": 7.2,
+        "credits": 21,
+        "commute_minutes": 45
+      },
+      "probability": 0.8728,
+      "contributions": {
+        "workload_high": 0.04180000000000006,
+        "sleep_low": 0.0,
+        "attendance_low": 0.25680000000000003,
+        "missed_high": 0.30280000000000007
+      },
+      "pass": 0.19856801029562368
+    },
+    {
+      "input": {
+        "attendance_rate": 0.92,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 0,
+        "sleep_hours": 6,
+        "credits": 21,
+        "commute_minutes": 45
+      },
+      "probability": 0.26959999999999995,
+      "contributions": {
+        "workload_high": 0.11199999999999996,
+        "sleep_low": 0.09519999999999995,
+        "attendance_low": 0.0,
+        "missed_high": 0.0
+      },
+      "pass": 0.6301687282922183
+    },
+    {
+      "input": {
+        "attendance_rate": 0.92,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 2,
+        "sleep_hours": 6,
+        "credits": 21,
+        "commute_minutes": 45
+      },
+      "probability": 0.6839999999999999,
+      "contributions": {
+        "workload_high": 0.07999999999999985,
+        "sleep_low": 0.06799999999999995,
+        "attendance_low": 0.0,
+        "missed_high": 0.4144
+      },
+      "pass": 0.2701002738430471
+    },
+    {
+      "input": {
+        "attendance_rate": 0.78,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 0,
+        "sleep_hours": 6,
+        "credits": 21,
+        "commute_minutes": 45
+      },
+      "probability": 0.655,
+      "contributions": {
+        "workload_high": 0.09999999999999998,
+        "sleep_low": 0.08500000000000008,
+        "attendance_low": 0.3854000000000001,
+        "missed_high": 0.0
+      },
+      "pass": 0.3784456975840528
+    },
+    {
+      "input": {
+        "attendance_rate": 0.78,
+        "self_study_hours": 9,
+        "prior_gpa": 2.8,
+        "failed_courses": 1,
+        "missed_assignments": 2,
+        "sleep_hours": 6,
+        "credits": 21,
+        "commute_minutes": 45
+      },
+      "probability": 0.9102,
+      "contributions": {
+        "workload_high": 0.04399999999999993,
+        "sleep_low": 0.03739999999999999,
+        "attendance_low": 0.22620000000000007,
+        "missed_high": 0.2552
+      },
+      "pass": 0.1167879624808003
+    }
+  ],
+  "schedules": [
+    {
+      "requests": [
+        {
+          "code": "AI201",
+          "sessions": 2,
+          "difficulty": 4
+        },
+        {
+          "code": "STA101",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "WEB201",
+          "sessions": 2,
+          "difficulty": 3
+        }
+      ],
+      "slots": [
+        "T2@07:30",
+        "T2@09:30",
+        "T2@14:00",
+        "T2@16:00",
+        "T2@19:00",
+        "T3@07:30",
+        "T3@09:30",
+        "T3@14:00",
+        "T3@16:00",
+        "T3@19:00",
+        "T4@07:30",
+        "T4@09:30",
+        "T4@14:00",
+        "T4@16:00",
+        "T4@19:00",
+        "T5@07:30",
+        "T5@09:30",
+        "T5@14:00",
+        "T5@16:00",
+        "T5@19:00",
+        "T6@07:30",
+        "T6@09:30",
+        "T6@14:00",
+        "T6@16:00",
+        "T6@19:00"
+      ],
+      "preference": "morning",
+      "items": [
+        {
+          "code": "AI201",
+          "session": 1,
+          "day": "T2",
+          "time": "07:30"
+        },
+        {
+          "code": "STA101",
+          "session": 1,
+          "day": "T2",
+          "time": "09:30"
+        },
+        {
+          "code": "AI201",
+          "session": 2,
+          "day": "T3",
+          "time": "07:30"
+        },
+        {
+          "code": "STA101",
+          "session": 2,
+          "day": "T3",
+          "time": "09:30"
+        },
+        {
+          "code": "WEB201",
+          "session": 1,
+          "day": "T4",
+          "time": "07:30"
+        },
+        {
+          "code": "WEB201",
+          "session": 2,
+          "day": "T5",
+          "time": "07:30"
+        }
+      ],
+      "explored": 7,
+      "score": 28
+    },
+    {
+      "requests": [
+        {
+          "code": "AI201",
+          "sessions": 2,
+          "difficulty": 4
+        },
+        {
+          "code": "STA101",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "WEB201",
+          "sessions": 2,
+          "difficulty": 3
+        }
+      ],
+      "slots": [
+        "T2@07:30",
+        "T2@09:30",
+        "T2@14:00",
+        "T2@16:00",
+        "T2@19:00",
+        "T3@07:30",
+        "T3@09:30",
+        "T3@14:00",
+        "T3@16:00",
+        "T3@19:00",
+        "T4@07:30",
+        "T4@09:30",
+        "T4@14:00",
+        "T4@16:00",
+        "T4@19:00",
+        "T5@07:30",
+        "T5@09:30",
+        "T5@14:00",
+        "T5@16:00",
+        "T5@19:00",
+        "T6@07:30",
+        "T6@09:30",
+        "T6@14:00",
+        "T6@16:00",
+        "T6@19:00"
+      ],
+      "preference": "afternoon",
+      "items": [
+        {
+          "code": "AI201",
+          "session": 1,
+          "day": "T2",
+          "time": "14:00"
+        },
+        {
+          "code": "STA101",
+          "session": 1,
+          "day": "T2",
+          "time": "16:00"
+        },
+        {
+          "code": "AI201",
+          "session": 2,
+          "day": "T3",
+          "time": "14:00"
+        },
+        {
+          "code": "STA101",
+          "session": 2,
+          "day": "T3",
+          "time": "16:00"
+        },
+        {
+          "code": "WEB201",
+          "session": 1,
+          "day": "T4",
+          "time": "14:00"
+        },
+        {
+          "code": "WEB201",
+          "session": 2,
+          "day": "T5",
+          "time": "14:00"
+        }
+      ],
+      "explored": 7,
+      "score": 24
+    },
+    {
+      "requests": [
+        {
+          "code": "AI201",
+          "sessions": 2,
+          "difficulty": 4
+        },
+        {
+          "code": "STA101",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "WEB201",
+          "sessions": 2,
+          "difficulty": 3
+        }
+      ],
+      "slots": [
+        "T2@07:30",
+        "T2@09:30",
+        "T2@14:00",
+        "T2@16:00",
+        "T2@19:00",
+        "T3@07:30",
+        "T3@09:30",
+        "T3@14:00",
+        "T3@16:00",
+        "T3@19:00",
+        "T4@07:30",
+        "T4@09:30",
+        "T4@14:00",
+        "T4@16:00",
+        "T4@19:00",
+        "T5@07:30",
+        "T5@09:30",
+        "T5@14:00",
+        "T5@16:00",
+        "T5@19:00",
+        "T6@07:30",
+        "T6@09:30",
+        "T6@14:00",
+        "T6@16:00",
+        "T6@19:00"
+      ],
+      "preference": "evening",
+      "items": [
+        {
+          "code": "WEB201",
+          "session": 2,
+          "day": "T2",
+          "time": "07:30"
+        },
+        {
+          "code": "AI201",
+          "session": 1,
+          "day": "T2",
+          "time": "19:00"
+        },
+        {
+          "code": "AI201",
+          "session": 2,
+          "day": "T3",
+          "time": "19:00"
+        },
+        {
+          "code": "STA101",
+          "session": 1,
+          "day": "T4",
+          "time": "19:00"
+        },
+        {
+          "code": "STA101",
+          "session": 2,
+          "day": "T5",
+          "time": "19:00"
+        },
+        {
+          "code": "WEB201",
+          "session": 1,
+          "day": "T6",
+          "time": "19:00"
+        }
+      ],
+      "explored": 7,
+      "score": 20
+    },
+    {
+      "requests": [
+        {
+          "code": "AI201",
+          "sessions": 2,
+          "difficulty": 4
+        },
+        {
+          "code": "STA101",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "WEB201",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "ML301",
+          "sessions": 2,
+          "difficulty": 5
+        }
+      ],
+      "slots": [
+        "T2@07:30",
+        "T2@09:30",
+        "T2@14:00",
+        "T2@16:00",
+        "T2@19:00",
+        "T3@07:30",
+        "T3@09:30",
+        "T3@14:00",
+        "T3@16:00",
+        "T3@19:00",
+        "T4@07:30",
+        "T4@09:30",
+        "T4@14:00",
+        "T4@16:00",
+        "T4@19:00",
+        "T5@07:30",
+        "T5@09:30",
+        "T5@14:00",
+        "T5@16:00",
+        "T5@19:00",
+        "T6@07:30",
+        "T6@09:30",
+        "T6@14:00",
+        "T6@16:00",
+        "T6@19:00"
+      ],
+      "preference": "morning",
+      "items": [
+        {
+          "code": "ML301",
+          "session": 1,
+          "day": "T2",
+          "time": "07:30"
+        },
+        {
+          "code": "AI201",
+          "session": 1,
+          "day": "T2",
+          "time": "09:30"
+        },
+        {
+          "code": "ML301",
+          "session": 2,
+          "day": "T3",
+          "time": "07:30"
+        },
+        {
+          "code": "AI201",
+          "session": 2,
+          "day": "T3",
+          "time": "09:30"
+        },
+        {
+          "code": "STA101",
+          "session": 1,
+          "day": "T4",
+          "time": "07:30"
+        },
+        {
+          "code": "WEB201",
+          "session": 1,
+          "day": "T4",
+          "time": "09:30"
+        },
+        {
+          "code": "STA101",
+          "session": 2,
+          "day": "T5",
+          "time": "07:30"
+        },
+        {
+          "code": "WEB201",
+          "session": 2,
+          "day": "T5",
+          "time": "09:30"
+        }
+      ],
+      "explored": 9,
+      "score": 40
+    },
+    {
+      "requests": [
+        {
+          "code": "AI201",
+          "sessions": 2,
+          "difficulty": 4
+        },
+        {
+          "code": "STA101",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "WEB201",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "ML301",
+          "sessions": 2,
+          "difficulty": 5
+        }
+      ],
+      "slots": [
+        "T2@07:30",
+        "T2@09:30",
+        "T2@14:00",
+        "T2@16:00",
+        "T2@19:00",
+        "T3@07:30",
+        "T3@09:30",
+        "T3@14:00",
+        "T3@16:00",
+        "T3@19:00",
+        "T4@07:30",
+        "T4@09:30",
+        "T4@14:00",
+        "T4@16:00",
+        "T4@19:00",
+        "T5@07:30",
+        "T5@09:30",
+        "T5@14:00",
+        "T5@16:00",
+        "T5@19:00",
+        "T6@07:30",
+        "T6@09:30",
+        "T6@14:00",
+        "T6@16:00",
+        "T6@19:00"
+      ],
+      "preference": "afternoon",
+      "items": [
+        {
+          "code": "ML301",
+          "session": 1,
+          "day": "T2",
+          "time": "14:00"
+        },
+        {
+          "code": "AI201",
+          "session": 1,
+          "day": "T2",
+          "time": "16:00"
+        },
+        {
+          "code": "ML301",
+          "session": 2,
+          "day": "T3",
+          "time": "14:00"
+        },
+        {
+          "code": "AI201",
+          "session": 2,
+          "day": "T3",
+          "time": "16:00"
+        },
+        {
+          "code": "STA101",
+          "session": 1,
+          "day": "T4",
+          "time": "14:00"
+        },
+        {
+          "code": "WEB201",
+          "session": 1,
+          "day": "T4",
+          "time": "16:00"
+        },
+        {
+          "code": "STA101",
+          "session": 2,
+          "day": "T5",
+          "time": "14:00"
+        },
+        {
+          "code": "WEB201",
+          "session": 2,
+          "day": "T5",
+          "time": "16:00"
+        }
+      ],
+      "explored": 9,
+      "score": 32
+    },
+    {
+      "requests": [
+        {
+          "code": "AI201",
+          "sessions": 2,
+          "difficulty": 4
+        },
+        {
+          "code": "STA101",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "WEB201",
+          "sessions": 2,
+          "difficulty": 3
+        },
+        {
+          "code": "ML301",
+          "sessions": 2,
+          "difficulty": 5
+        }
+      ],
+      "slots": [
+        "T2@07:30",
+        "T2@09:30",
+        "T2@14:00",
+        "T2@16:00",
+        "T2@19:00",
+        "T3@07:30",
+        "T3@09:30",
+        "T3@14:00",
+        "T3@16:00",
+        "T3@19:00",
+        "T4@07:30",
+        "T4@09:30",
+        "T4@14:00",
+        "T4@16:00",
+        "T4@19:00",
+        "T5@07:30",
+        "T5@09:30",
+        "T5@14:00",
+        "T5@16:00",
+        "T5@19:00",
+        "T6@07:30",
+        "T6@09:30",
+        "T6@14:00",
+        "T6@16:00",
+        "T6@19:00"
+      ],
+      "preference": "evening",
+      "items": [
+        {
+          "code": "STA101",
+          "session": 2,
+          "day": "T2",
+          "time": "07:30"
+        },
+        {
+          "code": "ML301",
+          "session": 1,
+          "day": "T2",
+          "time": "19:00"
+        },
+        {
+          "code": "WEB201",
+          "session": 1,
+          "day": "T3",
+          "time": "07:30"
+        },
+        {
+          "code": "ML301",
+          "session": 2,
+          "day": "T3",
+          "time": "19:00"
+        },
+        {
+          "code": "WEB201",
+          "session": 2,
+          "day": "T4",
+          "time": "07:30"
+        },
+        {
+          "code": "AI201",
+          "session": 1,
+          "day": "T4",
+          "time": "19:00"
+        },
+        {
+          "code": "AI201",
+          "session": 2,
+          "day": "T5",
+          "time": "19:00"
+        },
+        {
+          "code": "STA101",
+          "session": 1,
+          "day": "T6",
+          "time": "19:00"
+        }
+      ],
+      "explored": 9,
+      "score": 20
+    }
+  ]
+}

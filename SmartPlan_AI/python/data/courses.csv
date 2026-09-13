@@ -1,0 +1,18 @@
+code,name,credits,difficulty,weekly_sessions,prerequisites
+PRG101,Kỹ thuật lập trình,3,2,2,
+MAT101,Toán rời rạc,3,3,2,
+STA101,Xác suất thống kê,3,3,2,
+DSA201,Cấu trúc dữ liệu và giải thuật,4,4,2,PRG101
+DBS201,Cơ sở dữ liệu,3,3,2,PRG101
+SWE201,Công nghệ phần mềm,3,3,2,PRG101
+WEB201,Phát triển ứng dụng web,3,3,2,PRG101|DBS201
+AI201,Trí tuệ nhân tạo,3,4,2,DSA201|MAT101
+ML301,Máy học,3,5,3,AI201|STA101
+BN301,Mô hình xác suất và mạng Bayes,3,4,2,AI201|STA101
+ETH301,Đạo đức và AI có trách nhiệm,2,2,1,AI201
+PM301,Quản lý dự án CNTT,3,3,2,SWE201
+DE301,Kỹ thuật dữ liệu,3,4,2,DBS201|STA101
+CV401,Thị giác máy tính,3,5,3,ML301
+NLP401,Xử lý ngôn ngữ tự nhiên,3,5,3,ML301
+RL401,Học tăng cường,3,5,3,AI201|STA101
+CAP401,Đồ án ứng dụng AI,5,5,3,ML301|WEB201|PM301|ETH301

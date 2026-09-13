@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smartplan-ai"
+version = "1.0.0"
+description = "Explainable AI demonstrator for personalized study planning"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0,<3",
+  "pandas>=2.0,<3",
+  "scikit-learn>=1.5,<2",
+  "joblib>=1.4,<2",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["smartplan*"]
